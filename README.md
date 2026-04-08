@@ -10,7 +10,7 @@
 -   **Tools**: Sui CLI (v1.68.0+), pnpm
 
 ## 💡 功能演示
-1. Connect Wallet: 使用 Sui Wallet (Testnet) 连接应用。
+1. Connect Wallet: 使用 Sui Wallet (Testnet) 连接应用1。
 
 2. Create Greeting: 调用合约 new 函数，在链上创建一个包含 "Hello world!" 的共享对象。
 
