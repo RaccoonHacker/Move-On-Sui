@@ -2,7 +2,7 @@
 
 这是一个基于 **Sui Network** 开发的全栈去中心化应用 (DApp)。它实现了在 Sui Testnet 上部署 Move 智能合约，并通过 React 前端进行链上数据交互（创建与修改对象）。
 
-## 🛠 技术栈
+## 🛠 技术栈1
 
 -   **Smart Contract**: Move 语言 (Sui Move 2024)
 -   **Frontend**: React + Vite + Radix UI
